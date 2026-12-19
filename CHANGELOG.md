@@ -1,5 +1,12 @@
 # @ktarmyshov/income-tax
 
+## 1.0.2
+
+### Patch Changes
+
+- cbf6309: dependabot: dependency updates for PR #63
+- 0ea711f: dependabot: dependency updates for PR #65
+
 ## 1.0.1
 
 ### Patch Changes
